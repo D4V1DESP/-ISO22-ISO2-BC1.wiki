@@ -13,5 +13,5 @@ A la espera del último integrante del grupo.
 - 3º: Elección de 6 Requisitos Funcionales para su posterior desarrollo.
 - 4º: Hemos llegado al acuerdo de realizar una reunión cada lunes, exceptuando imprevistos debidamente justificados.
 ## Tareas a Realizar:
-- Próxima reunión 24/20/2022
+- Próxima reunión 24/10/2022
 - Preguntar al profesor acerca del clonado de repositorio de GitHub en Eclipse
