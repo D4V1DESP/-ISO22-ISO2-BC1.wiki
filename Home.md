@@ -20,6 +20,9 @@ Cabe destacar que los requisitos 1 y 2 están centrados en funcionalidades relac
 - CDU 6 --> REQ 6
 
 Descripción CDU:
+
+> **CDU 1: (Poder añadir, borrar, modificar y mostrar la información sobre los negocios):** Dará a los dueños de negocios del camino la posibilidad de añadir, borrar, modificar y mostrar la información que ellos deseen acerca de sus negocios.
+
 > **CDU 2: (Leer y responder los comentarios de los peregrinos):** El usuario tendrá acceso a la lectura de los comentarios que realicen los peregrinos y, además, también tendrá la posibilidad de responder a ellos.
 
 > **CDU 4: (Planificar las etapas en función de la disponibilidad de recursos y tiempo disponibles):** El objetivo será llevar a cabo un seguimiento de los recursos y tiempo restantes para cada uno de los usuarios de la aplicación, para así poder ofrecerle la mejor planificación de etapas disponible según el camino seleccionado.
