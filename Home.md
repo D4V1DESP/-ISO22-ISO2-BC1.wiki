@@ -28,3 +28,61 @@ Descripción CDU:
 > **CDU 4: (Planificar las etapas en función de la disponibilidad de recursos y tiempo disponibles):** El objetivo será llevar a cabo un seguimiento de los recursos y tiempo restantes para cada uno de los usuarios de la aplicación, para así poder ofrecerle la mejor planificación de etapas disponible según el camino seleccionado.
 
 > **CDU 5: (Número de peregrinos que han usado y están usando la aplicación):** Se tendrá que gestionar el total de personas que hayan usado la aplicación, a su vez también se controlará el número de personas que estarán utilizando la aplicación en tiempo real.
+
+## Planificación del PUD:
+Para la realización del proyecto vamos a utilizar un sistema cliente/servidor, por el que habrá que desarrollar una parte cliente y otra servidor.
+Hemos definido que la línea base de arquitectura se terminará con el desarrollo de los casos de uso CDU3 y CDU4.
+
+Supuestos:
+- Una semana de trabajo son 40 horas laborables
+- Jornada laboral de 8 horas
+- Cobraremos 30€/hora
+- Cada persona puede trabajar en cualquier ámbito
+- Los días festivos y fines de semana serán no laborables
+- Vamos a formar grupos funcionales, juntando los tiempos del cliente con el servidor.
+- Un caso de uso se va a realizar en una única iteración
+- La unidad mínima de tiempo será la hora
+- Si se termina una iteración, no se podrá iniciar otra en el mismo día
+- Las tareas se reparten entre las personas del proyecto
+
+Tablas de esfuerzos:
+- Tabla de esfuerzo del cliente:
+
+![image](https://user-images.githubusercontent.com/114017497/200651206-e0c4d124-4f96-41bf-bb21-9206d6cc24f9.png)
+
+- Tabla de esfuerzo del servidor:
+
+![image](https://user-images.githubusercontent.com/114017497/200651444-bbb94496-5e67-428e-b575-e1756d36a8b3.png)
+
+- Tabla de esfuerzo aplicando grupos funcionales:
+
+![image](https://user-images.githubusercontent.com/114017497/200651532-fe368bbb-4c0b-48a7-aa0b-dbad8c5b76cb.png)
+
+Tabla de reparto de tareas:
+
+![image](https://user-images.githubusercontent.com/114017497/200655824-173cead0-8fb8-409f-842c-5123780da583.png)
+![image](https://user-images.githubusercontent.com/114017497/200655901-dc6bd037-e75a-4b2d-bdcc-1dae7dc949e7.png)
+
+Tabla de planificación:
+
+En esta tabla se queda reflejado el coste, como el tiempo que nos llevará cada iteración, desde el inicio al final del proyecto, teniendo en cuenta como hemos citado en los supuestos, que las tareas se realizaran por varios miembros del equipo.
+
+![image](https://user-images.githubusercontent.com/114017497/200652394-6ec1b17d-8be3-4ce4-88b7-a10a81ba897e.png)
+
+
+Agenda:
+
+![image](https://user-images.githubusercontent.com/114017497/200653072-382643b3-8cc3-4aed-975b-a04a06849ee5.png)
+
+Teniendo en cuenta 30€/hora como salario para cada persona, así como una jornada laboral de 8 horas al días con 5 días cada semana, contaremos con un presupuesto necesario de 12630€ y esfuerzo total de 401 horas.
+
+Coste total: 12630€
+
+Esfuerzo total: 401 horas
+
+
+
+
+
+
+
