@@ -60,8 +60,7 @@ Tablas de esfuerzos:
 
 Tabla de reparto de tareas:
 
-![image](https://user-images.githubusercontent.com/114017497/200655824-173cead0-8fb8-409f-842c-5123780da583.png)
-![image](https://user-images.githubusercontent.com/114017497/200655901-dc6bd037-e75a-4b2d-bdcc-1dae7dc949e7.png)
+![image](https://user-images.githubusercontent.com/114017497/200769019-beef0502-5de2-4d98-8a7a-0e11fe7c12c6.png)
 
 Tabla de planificación:
 
@@ -72,7 +71,7 @@ En esta tabla se queda reflejado el coste, como el tiempo que nos llevará cada 
 
 Agenda:
 
-![image](https://user-images.githubusercontent.com/114017497/200653072-382643b3-8cc3-4aed-975b-a04a06849ee5.png)
+![image](https://user-images.githubusercontent.com/114017497/200768553-51a7588d-4b08-44f6-aff8-47acce854bb9.png)
 
 Teniendo en cuenta 30€/hora como salario para cada persona, así como una jornada laboral de 8 horas al días con 5 días cada semana, contaremos con un presupuesto necesario de 12630€ y esfuerzo total de 401 horas.
 
