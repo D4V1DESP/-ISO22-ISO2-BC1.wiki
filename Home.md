@@ -25,6 +25,8 @@ Descripción CDU:
 
 > **CDU 2: (Leer y responder los comentarios de los peregrinos):** El usuario tendrá acceso a la lectura de los comentarios que realicen los peregrinos y, además, también tendrá la posibilidad de responder a ellos.
 
+> **CDU 3: (Mostrar información acerca de los distintos caminos):** El programa imprimirá por pantalla un resumen superficial de todos los caminos disponibles. Si se quiere ver con detalle toda la información de un camino, primero se seleccionará y, tras esto, se imprimirá por pantalla toda la información disponible.
+
 > **CDU 4: (Planificar las etapas en función de la disponibilidad de recursos y tiempo disponibles):** El objetivo será llevar a cabo un seguimiento de los recursos y tiempo restantes para cada uno de los usuarios de la aplicación, para así poder ofrecerle la mejor planificación de etapas disponible según el camino seleccionado.
 
 > **CDU 5: (Número de peregrinos que han usado y están usando la aplicación):** Se tendrá que gestionar el total de personas que hayan usado la aplicación, a su vez también se controlará el número de personas que estarán utilizando la aplicación en tiempo real.
