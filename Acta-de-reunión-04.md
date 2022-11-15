@@ -5,8 +5,10 @@ David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm
 Esta semana no ha habido ningún imprevisto.
 ## Orden del día:
 - Reorganización de la agenda del proyecto.
+- Creación de la pagina 'Gestión del cambio'.
 ## Resumen de la reunión:
-Debido a una planificación del proyecto inicial muy optimista y tomando el consejo de Ismael Caballero, hemos reorganizado la agenda de nuestro proyecto para poder disponer de más tiempo. Los cambios principales que hemos realizado en el proyecto se basan en la realización paralela de las iteraciones por parejas, exceptuando la última (Iteración 6) para que así no haya ningún miembro del equipo con sobrecarga de trabajo. 
+Debido a una planificación inicial del proyecto defectuosa, hemos reorganizado la agenda de nuestro proyecto para poder disponer de más tiempo. Los cambios principales que hemos realizado en el proyecto se basan en la realización paralela de las iteraciones por parejas, exceptuando la última (Iteración 6) para que así no haya ningún miembro del equipo con sobrecarga de trabajo.
+Una vez visto esto, hemos creado la página 'Gestión del cambio', donde se irán plasmando todos los cambios que realicemos con respecto al proyecto mientras estemos realizándolo, por lo que de momento contiene el cambio realizado esta semana en la planificación del proyecto.
 ## Tareas a Realizar:
 - Realización de las iteraciones 1 y 2.
 - Próxima reunión 21/11/2022.
