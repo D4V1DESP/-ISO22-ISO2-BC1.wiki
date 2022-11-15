@@ -46,6 +46,7 @@ Supuestos:
 - La unidad mínima de tiempo será la hora
 - Si se termina una iteración, no se podrá iniciar otra en el mismo día
 - Las tareas se reparten entre las personas del proyecto
+- Las iteraciones se podrán solapar siempre y cuando exista un equipo disponible y no existan dependencias con iteraciones anteriores
 
 Tablas de esfuerzos:
 - Tabla de esfuerzo del cliente:
