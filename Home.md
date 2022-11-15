@@ -62,18 +62,18 @@ Tablas de esfuerzos:
 
 Tabla de reparto de tareas:
 
-![image](https://user-images.githubusercontent.com/114017497/200769019-beef0502-5de2-4d98-8a7a-0e11fe7c12c6.png)
+![image](https://user-images.githubusercontent.com/114017497/201994214-5258757d-b830-4a95-82cc-37c3967f89ef.png)
 
 Tabla de planificación:
 
 En esta tabla se queda reflejado el coste, como el tiempo que nos llevará cada iteración, desde el inicio al final del proyecto, teniendo en cuenta como hemos citado en los supuestos, que las tareas se realizaran por varios miembros del equipo.
 
-![image](https://user-images.githubusercontent.com/114017497/200652394-6ec1b17d-8be3-4ce4-88b7-a10a81ba897e.png)
+![image](https://user-images.githubusercontent.com/114017497/201994335-151273c5-0005-4591-8b24-c5ff096fb533.png)
 
 
 Agenda:
 
-![image](https://user-images.githubusercontent.com/114017497/200768553-51a7588d-4b08-44f6-aff8-47acce854bb9.png)
+![image](https://user-images.githubusercontent.com/114017497/201994476-ae083f98-d939-4a1a-b76d-56cc54be1a82.png)
 
 Teniendo en cuenta 30€/hora como salario para cada persona, así como una jornada laboral de 8 horas al días con 5 días cada semana, contaremos con un presupuesto necesario de 12630€ y esfuerzo total de 401 horas.
 
