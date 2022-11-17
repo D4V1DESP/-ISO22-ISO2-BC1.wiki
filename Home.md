@@ -50,6 +50,12 @@ Supuestos:
 
 Tablas de esfuerzos:
 - Tabla de esfuerzo del cliente:
+Para el desarrollo de las aplicaciones del cliente, hemos juntado las tres aplicaciones de los dueños del negocio, los peregrinos y los dueños de la aplicación en una misma tabla de esfuerzos.
+- Los casos de uso 1 y 2 se corresponderán a la aplicación de parte de los dueños del negocio.
+- Los casos de uso 3 y 4 formarán parte de la aplicación de los peregrinos.
+- Los casos de uso 5 y 6 formarán parte de la aplicación de los dueños de la aplicación.
+
+A medida que se vayan completando dichos requisitos, se especificará los componentes a los que hace alusión
 
 ![image](https://user-images.githubusercontent.com/114017497/200651206-e0c4d124-4f96-41bf-bb21-9206d6cc24f9.png)
 
