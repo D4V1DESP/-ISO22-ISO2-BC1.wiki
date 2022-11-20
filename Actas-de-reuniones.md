@@ -1,0 +1,93 @@
+En esta página agruparemos todas las reuniones realizadas durante el proyecto.
+
+# Acta de la Reunión 17/10/2022
+### Asistentes:
+David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
+## Imprevistos:
+A la espera del último integrante del grupo.
+## Orden del día:
+- Elección del representante.
+- Creación del repositorio en GitHub.
+- Elección de [requisitos funcionales](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki#requisitos-funcionales).
+## Resumen de la reunión:
+- 1º: Realización de la votación del representante y secretario del grupo, por decisión unánime han salido como elegidos David como representante y Jose Luis como secretario.
+- 2º: Creación del repositorio en GitHub.
+- 3º: Elección de 6 Requisitos Funcionales para su posterior desarrollo.
+- 4º: Hemos llegado al acuerdo de realizar una reunión cada lunes, exceptuando imprevistos debidamente justificados.
+## Tareas a Realizar:
+- Próxima reunión 24/10/2022
+- Preguntar al profesor acerca del clonado de repositorio de GitHub en Eclipse
+
+# Acta de la Reunión 24/10/2022
+### Asistentes:
+David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
+## Imprevistos:
+A la espera del último integrante del grupo (de nuevo).
+## Orden del día:
+- Revisión a realizar de las tareas restantes.
+- Reparto de los [casos de uso](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki#correspondencia-de-los-requisitos-con-los-casos-de-uso).
+## Resumen de la reunión:
+Reparto de los casos de uso a realizar entre los integrantes del grupo. El reparto ha quedado de la siguiente manera:
+- El caso de uso 1 será realizado por Pablo Díaz.
+- El caso de uso 2 será realizado por Johnatan Mora.
+- El caso de uso 3 será realizado por José Luis Nieto.
+- El caso de uso 4 y 5 será realizado por David Gómez.
+- El caso de uso 6 será realizado por Pablo Porrero.
+## Tareas a Realizar:
+- Próxima reunión a determinar más adelante debido a festividades.
+
+# Acta de la Reunión 08/11/2022
+### Asistentes:
+David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
+## Imprevistos:
+Debido a las festividades, a algunos integrantes se les ha olvidado realizar las descripciones de algunos casos de uso.
+## Orden del día:
+- Realización de la [planificación del PUD](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki#planificación-del-pud) de nuestro proyecto.
+## Resumen de la reunión:
+Tras deliberar los supuestos que tendrá nuestro proyecto (como puede ser el pago a cada integrante por hora, la formación de grupos funcionales o el reparto de las tareas entre los participantes del proyecto) hemos deliberado los esfuerzos que realizaremos para desarrollar el programa del cliente y del servidor. Lo siguiente ha sido repartir estos esfuerzos entre los integrantes del grupo y hemos realizado la tabla final de planificación, ajustándola a nuestra agenda, con lo que ha quedado plasmado que nuestro proyecto comenzó el lunes 7 de noviembre y, según esta planificación, deberá acabar el 7 de diciembre.
+## Tareas a Realizar:
+- Próxima reunión 15/11/2022
+
+# Acta de la Reunión 14/11/2022
+### Asistentes:
+David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
+## Imprevistos:
+Esta semana no ha habido ningún imprevisto.
+## Orden del día:
+- Reorganización de la agenda del proyecto.
+- Creación de la página [Gestión del cambio](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Gestión-del-Cambio).
+- Creación de la página [Gestión de la configuración](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Gestión-de-la-Configuración).
+- Creación de la página [Gestión de calidad](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Gestión-de-Calidad).
+- Creación de la página [Autoevaluación](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Autoevaluación).
+## Resumen de la reunión:
+Debido a una planificación inicial del proyecto defectuosa, hemos reorganizado la agenda de nuestro proyecto para poder disponer de más tiempo. Los cambios principales que hemos realizado en el proyecto se basan en la realización paralela de las iteraciones por parejas, exceptuando la última (Iteración 6) para que así no haya ningún miembro del equipo con sobrecarga de trabajo.
+
+Una vez visto esto, hemos creado la página [Gestión del cambio](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Gestión-del-Cambio), donde se irán plasmando todos los cambios que realicemos con respecto al proyecto mientras estemos realizándolo, por lo que de momento contiene el cambio realizado esta semana en la planificación del proyecto.
+
+Tras esto, hemos creado la pagina [Gestión de la configuración](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Gestión-de-la-Configuración), donde se reflejarán aspectos como puede ser quien aprueba los requisitos, quien se responsabiliza de los componentes, etc.
+
+Seguidamente hemos creado la página de  [Gestión de calidad](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Gestión-de-Calidad) la cual usaremos más adelante para especificar las características de calidad que tendrá nuestro software.
+
+Por último, hemos creado la página de [Autoevaluación](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Autoevaluación) donde cada integrante del proyecto reflejaremos nuestra implicación en el proyecto y aspectos en los que podríamos mejorar, entre otras cosas. Esta página será rellenada una vez este realizado el proyecto.
+## Tareas a Realizar:
+- Realización de las iteraciones 1 y 2.
+- Próxima reunión 21/11/2022.
+
+# Acta de la Reunión 17/11/2022
+### Asistentes:
+David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
+## Imprevistos:
+No ha habido ningún imprevisto.
+## Orden del día:
+- Especificación de versiones de los componentes.
+- Especificación de los requisitos funcionales que tendrá cada aplicación.
+- Estructuración de las ramas.
+## Resumen de la reunión:
+En esta reunión hemos estado deliberando con cuantas versiones vamos a contar para nuestros componentes, especificando también en que requisitos funcionales satisfará el componente cuando este en su versión final.
+
+Además hemos especificado en que ramas se deben hacer los commits de estas versiones, con sus respectivas ramas para realizar fixes si son necesarios. 
+
+Todo esto viene especificado en la página de [Gestión de la Configuración](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Gestión-de-la-Configuración#versiones-de-las-construcciones).
+## Tareas a Realizar:
+- Próxima reunión 21/11/2022
+- Realización de los commits relacionados con la iteración 1 y 2.
