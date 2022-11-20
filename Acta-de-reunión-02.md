@@ -5,7 +5,7 @@ David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm
 A la espera del último integrante del grupo (de nuevo).
 ## Orden del día:
 - Revisión a realizar de las tareas restantes.
-- Reparto de los casos de uso.
+- Reparto de los [casos de uso](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki#correspondencia-de-los-requisitos-con-los-casos-de-uso).
 ## Resumen de la reunión:
 Reparto de los casos de uso a realizar entre los intengrantes del grupo. El reparto ha quedado de la siguiente manera:
 - El caso de uso 1 será realizado por Pablo Díaz.
