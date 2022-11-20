@@ -1,4 +1,4 @@
-# Acta de la Reunión 08/11/2022
+# Acta de la Reunión 14/11/2022
 ### Asistentes:
 David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
 ## Imprevistos:
