@@ -6,7 +6,7 @@ A la espera del último integrante del grupo.
 ## Orden del día:
 - Elección del representante.
 - Creación del repositorio en GitHub.
-- Elección de requisitos funcionales.
+- Elección de [requisitos funcionales](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki#requisitos-funcionales).
 ## Resumen de la reunión:
 - 1º: Realización de la votación del representante y secretario del grupo, por decisión unánime han salido como elegidos David como representante y Jose Luis como secretario.
 - 2º: Creación del repositorio en GitHub.
