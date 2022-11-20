@@ -7,7 +7,7 @@ A la espera del último integrante del grupo (de nuevo).
 - Revisión a realizar de las tareas restantes.
 - Reparto de los [casos de uso](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki#correspondencia-de-los-requisitos-con-los-casos-de-uso).
 ## Resumen de la reunión:
-Reparto de los casos de uso a realizar entre los intengrantes del grupo. El reparto ha quedado de la siguiente manera:
+Reparto de los casos de uso a realizar entre los integrantes del grupo. El reparto ha quedado de la siguiente manera:
 - El caso de uso 1 será realizado por Pablo Díaz.
 - El caso de uso 2 será realizado por Johnatan Mora.
 - El caso de uso 3 será realizado por José Luis Nieto.
