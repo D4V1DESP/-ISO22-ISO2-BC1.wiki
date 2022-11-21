@@ -100,13 +100,14 @@ Hemos tenido un retraso de un día para hacer los commits de las iteraciones 1 y
 ## Orden del día:
 - Realización de los commits de las iteraciones 1 y 2.
 - Ligero retoque a la planificación del proyecto.
+- Creación de las ramas para las iteraciones 3 y 4.
 ## Resumen de la reunión:
 Lo primero abordado en esta reunión es la [separación de la tabla de esfuerzos del cliente](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki#planificación-del-pud) en pequeñas subtablas de esfuerzo de las distintas aplicaciones a desarrollar. Además, debido al retraso que hemos tenido hemos cambiado las fechas de los siguientes commits retrasandolos 1 dia, afectando también a la entrega final del proyecto. Este cambio viene reflejado en la página [Gestión del cambio](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki#planificación-del-pud).
 
-Tras esto hemos realizado los commits de las iteraciones [1](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/Iteracion-1) y [2](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/Iteracion-2), incluyendo diagramas y código.
+Tras esto hemos realizado los commits de las iteraciones [1](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/Iteracion-1) y [2](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/Iteracion-2), incluyendo diagramas y código, además de cerrar sus respectivos issues (tras consensuar entre todos que están realizados correctamente).
 
+Por último, hemos creado las ramas pertinentes para las iteraciones [3](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/Iteracion-3) y [4](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/Iteracion-4), para cuando tengamos realizada esas iteraciones podamos subir el resultado ahí.
 
 ## Tareas a Realizar:
 - Próxima reunión 28/11/2022
 - Realización de los commits relacionados con las iteraciones 3 y 4.
-- Cierres de los issues relacionados con las iteraciones 1 y 2.
