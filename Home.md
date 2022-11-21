@@ -59,8 +59,17 @@ Para el desarrollo de las aplicaciones del cliente, hemos juntado las tres aplic
 - Los casos de uso 5 y 6 formarán parte de la aplicación de los dueños de la aplicación.
 
 A medida que se vayan completando dichos requisitos, se especificará los componentes a los que hace alusión
+- Tabla de esfuerzo de la aplicación de los dueños del negocio:
 
-![image](https://user-images.githubusercontent.com/114017497/200651206-e0c4d124-4f96-41bf-bb21-9206d6cc24f9.png)
+![image](https://user-images.githubusercontent.com/114017497/203103381-2505f43a-f7f1-4f4f-9d26-40b818511b0c.png)
+
+- Tabla de esfuerzo de la aplicación de los peregrinos:
+
+![image](https://user-images.githubusercontent.com/114017497/203104158-4ea22d94-037a-47e8-8378-dabb86c6c5ca.png)
+
+- Tabla de esfuerzo de la aplicación de los dueños de la aplicación:
+
+![image](https://user-images.githubusercontent.com/114017497/203104267-91dd75f6-4840-4dbd-bb6b-0835cf750ea1.png)
 
 - Tabla de esfuerzo del servidor:
 
