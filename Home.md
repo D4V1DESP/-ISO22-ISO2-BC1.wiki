@@ -31,6 +31,9 @@ Descripción CDU:
 
 > **CDU 5: (Número de peregrinos que han usado y están usando la aplicación):** Se tendrá que gestionar el total de personas que hayan usado la aplicación, a su vez también se controlará el número de personas que estarán utilizando la aplicación en tiempo real.
 
+> **CDU 6: (Número de peregrinos que están satisfechos con los diferentes servicios (4 estrellas o más sobre 5)):**
+Los dueños de 'Pilgrimfy' tendrán la opción de visualizar el número de peregrinos cuyas valoraciones de los servicios que ofrece la aplicación se encuentren por encima de 4 puntos sobre 5.
+
 ## Planificación del PUD:
 Para la realización del proyecto vamos a utilizar un sistema cliente/servidor, por el que habrá que desarrollar una parte cliente y otra servidor.
 Hemos definido que la línea base de arquitectura se terminará con el desarrollo de los casos de uso CDU3 y CDU4.
