@@ -91,3 +91,22 @@ Todo esto viene especificado en la página de [Gestión de la Configuración](ht
 ## Tareas a Realizar:
 - Próxima reunión 21/11/2022
 - Realización de los commits relacionados con la iteración 1 y 2.
+
+# Acta de la Reunión 21/11/2022
+### Asistentes:
+David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
+## Imprevistos:
+Hemos tenido un retraso de un día para hacer los commits de las iteraciones 1 y 2. Esto se verá reflejado en la planificación del proyecto.
+## Orden del día:
+- Realización de los commits de las iteraciones 1 y 2.
+- Ligero retoque a la planificación del proyecto.
+## Resumen de la reunión:
+Lo primero abordado en esta reunión es la [separación de la tabla de esfuerzos del cliente](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki#planificación-del-pud) en pequeñas subtablas de esfuerzo de las distintas aplicaciones a desarrollar. Además, debido al retraso que hemos tenido hemos cambiado las fechas de los siguientes commits retrasandolos 1 dia, afectando también a la entrega final del proyecto. Este cambio viene reflejado en la página [Gestión del cambio](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki#planificación-del-pud).
+
+Tras esto hemos realizado los commits de las iteraciones [1](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/Iteracion-1) y [2](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/Iteracion-2), incluyendo diagramas y código.
+
+
+## Tareas a Realizar:
+- Próxima reunión 28/11/2022
+- Realización de los commits relacionados con las iteraciones 3 y 4.
+- Cierres de los issues relacionados con las iteraciones 1 y 2.
