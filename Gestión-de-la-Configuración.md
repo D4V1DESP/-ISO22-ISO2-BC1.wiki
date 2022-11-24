@@ -40,7 +40,7 @@ En la iteración 2 se desarrollara el componente 2, con la funcionalidad de **pl
 #### Aplicación Dueños de Negocio:
 * Componente 3 -> v 0.3.0 (28/11)
 
-En la iteración 1 se desarrollara el componente 1, con la funcionalidad de **poder añadir, borrar o modificar o mostrar información sobre los negocios**, que nos dará lugar a la versión 0.3.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 1" y sus fixes se realizarán en la rama de "it3-testing".
+En la iteración 3 se desarrollara el componente 3, con la funcionalidad de **poder añadir, borrar o modificar o mostrar información sobre los negocios**, que nos dará lugar a la versión 0.3.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 1" y sus fixes se realizarán en la rama de "it3-testing".
 * Componente 4 -> v 0.4.0 (24/11)
 
 En la iteración 4 se desarrollara el componente 4, con la funcionalidad de poder **leer o responder comentarios**, que nos dará lugar a la versión 0.4.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 4" y sus fixes se realizarán en la rama de "it4-testing".
@@ -51,7 +51,7 @@ En la iteración 4 se desarrollara el componente 4, con la funcionalidad de pode
 En la iteración 5 se desarrollará el componente 5, con la funcionalidad de **número de peregrinos que usan o han usado la aplicación**, que nos dará lugar a la versión 0.5.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 5" y sus fixes se realizarán en la rama de "it5-testing".
 * Componente 6 -> v 0.6.0 (2/12)
 
-En la iteración 4 se desarrollara el componente 6, con la funcionalidad de **número de peregrinos satisfechos**, que nos dará lugar a la versión 0.6.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 6" y sus fixes se realizarán en la rama de "it6-testing".
+En la iteración 6 se desarrollara el componente 6, con la funcionalidad de **número de peregrinos satisfechos**, que nos dará lugar a la versión 0.6.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 6" y sus fixes se realizarán en la rama de "it6-testing".
 
 * Producto Mínimo Viable -> v 0.7.0 (2/12)
 
