@@ -14,4 +14,4 @@ La implementación de esta característica nos supondrá un aumento en el esfuer
 # Confidencialidad 
 Para esta subcaracterística de seguridad, con la que aseguraremos que los datos de nuestros usuarios estén protegidos, y su acceso solamente pueda ser por entidades autorizadas. Para poder realizar la implementación de esta característica de calidad, tendremos que realizar distintos requisitos no funcionales.
 
-Haremos uso de LDAP(Lightweight Directory Access Protocol), se trata de un protocolo, con el cuál vamos a conseguir contar con una validación externa de los usuarios que hagan uso de nuestra aplicación, a parte de que con ello reduciremos el tiempo en implementación, garantizando conseguir un grado de confidencialidad, con el coste de una mensualidad por el uso de este protocolo.
+Haremos uso de LDAP (Lightweight Directory Access Protocol), se trata de un protocolo, con el cuál vamos a conseguir contar con una validación externa de los usuarios que hagan uso de nuestra aplicación, a parte de que con ello reduciremos el tiempo en implementación, garantizando conseguir un grado de confidencialidad, con el coste de una mensualidad por el uso de este protocolo.
