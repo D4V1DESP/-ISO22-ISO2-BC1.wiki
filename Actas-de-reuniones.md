@@ -112,7 +112,7 @@ Por último, hemos creado las ramas pertinentes para las iteraciones [3](https:/
 - Próxima reunión 28/11/2022
 - Realización de los commits relacionados con las iteraciones 3 y 4.
 
-# Acta de la Reunión 21/11/2022
+# Acta de la Reunión 28/11/2022
 ### Asistentes:
 David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
 ## Imprevistos:
