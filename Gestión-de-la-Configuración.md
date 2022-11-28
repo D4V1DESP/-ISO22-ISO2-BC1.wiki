@@ -33,7 +33,7 @@ Para el control de versiones vamos a hacer uso de "Semantic Versioning" con el u
 * Componente 1 -> v 0.1.0 (21/11)
 
 En la iteración 1 se desarrollará el componente 1, con la funcionalidad de **mostrar información de los caminos**, que nos dará lugar a la versión 0.1.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 1" y sus fixes se realizarán en la rama de "it1-testing".
-* Componente 2 -> v 0.2.0 (28/11)
+* Componente 2 -> v 0.2.0 (21/11)
 
 En la iteración 2 se desarrollara el componente 2, con la funcionalidad de **planificar las etapas en función de los recursos disponibles**, que nos dará lugar a la versión 0.2.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 2" y sus fixes se realizarán en la rama de "it2-testing".
 
