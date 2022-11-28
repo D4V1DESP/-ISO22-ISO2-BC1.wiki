@@ -111,3 +111,25 @@ Por último, hemos creado las ramas pertinentes para las iteraciones [3](https:/
 ## Tareas a Realizar:
 - Próxima reunión 28/11/2022
 - Realización de los commits relacionados con las iteraciones 3 y 4.
+
+# Acta de la Reunión 21/11/2022
+### Asistentes:
+David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
+## Imprevistos:
+Al realizar el 'merge' de la rama 'Iteración 3' con la rama 'main' hemos encontrado conflictos con el archivo 'Pilgrimfy.vpp'.
+## Orden del día:
+- Realización del commit de la iteración 3, con su respectivo cierre de issue.
+- Añadir la información a la página 'Gestión de Calidad'.
+- Realización de los pull request de las ramas respectivas de las iteraciones, con sus respectivos merge con la rama 'main'.
+- Planteado la realización de la iteración 5.
+## Resumen de la reunión:
+Para comenzar esta reunión primero hemos revisado los diagramas y código relacionado con la iteración 3, dando el visto bueno y realizando su respectivo commit a la rama ['Iteración 3'](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/Iteracion-3).
+
+Seguidamente, hemos debatido sobre los aspectos de calidad que queremos que nuestro software tema, eligiendo los siguientes: Corrección Funcional, Protección frente a errores de usuario y Confidencialidad. Todo esto ha quedado detallado en la página ['Gestión de Calidad'](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Gestión-de-Calidad).
+
+Por último, hemos realizado los pull request necesarios de las iteraciones ya completadas, surgiendo en el proceso un conflicto de archivos, concretamente el archivo 'Pilgrimfy.vpp', ya que este se encuentra en la rama 'Iteración 3' e 'Iteración 4'. Como no hemos sabido encontrarle solución, hemos decidido buscar ayuda preguntándole a nuestro profesor y jefe de proyecto Ismael Caballero, pero esto lo haremos en su respectiva clase el jueves 01/12/2022.
+
+## Tareas a Realizar:
+- Próxima reunión 01/12/2022
+- Realización del commit relacionado con la iteración 5.
+- Buscar solución al tema de los archivos conflictivos relacionado al merge de la rama 'Iteración 3'.
