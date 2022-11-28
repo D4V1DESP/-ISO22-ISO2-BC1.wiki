@@ -38,10 +38,10 @@ En la iteración 1 se desarrollará el componente 1, con la funcionalidad de **m
 En la iteración 2 se desarrollara el componente 2, con la funcionalidad de **planificar las etapas en función de los recursos disponibles**, que nos dará lugar a la versión 0.2.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 2" y sus fixes se realizarán en la rama de "it2-testing".
 
 #### Aplicación Dueños de Negocio:
-* Componente 3 -> v 0.3.0 (28/11)
+* Componente 3 -> v 0.4.0 (28/11)
 
-En la iteración 3 se desarrollara el componente 3, con la funcionalidad de **poder añadir, borrar o modificar o mostrar información sobre los negocios**, que nos dará lugar a la versión 0.3.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 1" y sus fixes se realizarán en la rama de "it3-testing".
-* Componente 4 -> v 0.4.0 (24/11)
+En la iteración 3 se desarrollara el componente 3, con la funcionalidad de **poder añadir, borrar o modificar o mostrar información sobre los negocios**, que nos dará lugar a la versión 0.3.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 3" y sus fixes se realizarán en la rama de "it3-testing".
+* Componente 4 -> v 0.3.0 (24/11)
 
 En la iteración 4 se desarrollara el componente 4, con la funcionalidad de poder **leer o responder comentarios**, que nos dará lugar a la versión 0.4.X, siendo X el número de fixes, que hayamos aplicado al componente. Este componente será desarrollado en la rama "iteracion 4" y sus fixes se realizarán en la rama de "it4-testing".
 
