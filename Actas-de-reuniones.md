@@ -133,3 +133,29 @@ Por último, hemos realizado los pull request necesarios de las iteraciones ya c
 - Próxima reunión 01/12/2022
 - Realización del commit relacionado con la iteración 5.
 - Buscar solución al tema de los archivos conflictivos relacionado al merge de la rama 'Iteración 3'.
+
+# Acta de la Reunión 02/12/2022
+### Asistentes:
+David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
+## Imprevistos:
+Complicaciones para realizar el merge de la rama 'Iteración 5' con la rama main.
+## Orden del día:
+- Realización del commit de la iteración 6, con su respectivo cierre de issue.
+- Añadir la información a la página 'Gestión del Cambio'.
+- Realización de los pull request de la rama respectiva de la iteración 6, con su respectivo merge con la rama 'main'.
+- Reparto de los problemas de testing.
+## Resumen de la reunión:
+Para comenzar esta reunión primero hemos revisado los diagramas y código relacionado con la iteración 6, dando el visto bueno y realizando su respectivo commit a la rama ['Iteración 6'](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/Iteracion-6). Además hemos realizado el merge de la Iteración 5 con la rama main. Esto debería haberse hecho ayer, pero tuvimos complicaciones y decidimos verlo hoy de manera más calmada. Debido a esto, aunque nos reuniéramos ayer día 01/12/2022, no existe acta de reunión, puesto que lo único realizado fue el commit de la iteración 5.
+
+Seguidamente, hemos añadido a la página ['Gestión del Cambio'](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/wiki/Gestión-del-Cambio) la decisión tomada de expulsar al integrante Víctor Velasco Gutiérrez. Esto se ha decidido así debido al nulo interés del susodicho con respecto al desarrollo del proyecto.
+
+Tras esto, hemos realizado el pull request de la iteración 6. Todo esto puede verse reflejado en la rama ['main'](https://github.com/D4V1DESP/-ISO22-ISO2-BC1).
+
+Por último, hemos repartido los problemas a realizar de testing. Primero, hemos decidido las parejas (exceptuando una persona que trabajará sola debido a la expulsión del miembro) que trabajarán para realizar los testing a estos problemas. Después, se ha procedido al reparto de problemas, quedando las parejas (con sus problemas) de la siguiente manera:
+- Pablo Díaz Calderón y Pablo Porrero Almansa. (Problema 1 "Fecha")
+- Johnatan Mora Pardo y José Luis Nieto García-Carpintero (Problema 3 "Cuenta bancaria")
+- David Gómez Escobar. (Problema 2 "Triangulo")
+
+## Tareas a Realizar:
+- Próxima reunión 05/12/2022
+- Ir desarrollando los problemas de testing.
