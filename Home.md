@@ -1,6 +1,13 @@
 # Pilgrimfy: Gestión de Soporte al Peregrino en el Camino de Santiago.
 Enunciado: [Pilgrimfy](https://campusvirtual.uclm.es/mod/resource/view.php?id=747428)
 
+Integrantes del grupo de trabajo:
+- [David.Gomez31@alu.uclm.es](mailto:David.Gomez31@alu.uclm.es)
+- [Johnatan.Mora@alu.uclm.es](mailto:Johnatan.Mora@alu.uclm.es)
+- [JoseLuis.Nieto1@alu.uclm.es](mailto:JoseLuis.Nieto1@alu.uclm.es)
+- [Pablo.Porrero@alu.uclm.es](mailto:Pablo.Porrero@alu.uclm.es)
+- [Pablo.Diaz12@alu.uclm.es](mailto:Pablo.Diaz12@alu.uclm.es)
+
 ## Requisitos Funcionales:
 - 1º REQ: Poder añadir, borrar, modificar y mostrar la información sobre los negocios.
 - 2º REQ: Leer y responder los comentarios de los peregrinos.
