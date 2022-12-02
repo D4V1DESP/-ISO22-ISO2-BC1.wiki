@@ -5,3 +5,10 @@ Debido a la reunión realizada el pasado 10/11/2022 en la que se detecto un defe
 - Se ha ajustado la planificación de la agenda debido a estos cambios.
 
 Debido a la reunión realizada el día 21/11/2022 y a los problemas que hemos tenido con el software "Maven", hemos tenido que retrasar 1 día las iteraciones 1 y 2, y con ello, retrasar el resto de iteraciones 1 día.
+
+# Expulsión de un integrante del grupo
+Tras varios intentos de comunicación sin recibir respuesta y por el interés nulo mostrado por la realización del proyecto, el equipo ha decidido de manera unánime la expulsión del integrante Víctor Velasco González.
+
+Adjuntamos el mensaje enviado para comunicar este suceso:
+
+![image](https://user-images.githubusercontent.com/114909448/205359587-8d04465d-c68b-445b-8d7e-859b79efeb30.png)
