@@ -157,5 +157,25 @@ Por último, hemos repartido los problemas a realizar de testing. Primero, hemos
 - David Gómez Escobar. (Problema 2 "Triangulo")
 
 ## Tareas a Realizar:
-- Próxima reunión 05/12/2022
+- Próxima reunión 12/12/2022
 - Ir desarrollando los problemas de testing.
+
+# Acta de la Reunión 12/12/2022
+### Asistentes:
+David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
+## Imprevistos:
+No hemos tenido ningún imprevisto.
+## Orden del día:
+- Release de la beta de nuestro proyecto.
+- Cierre del issue de la alpha release.
+- Establecido el límite para realizar la primera parte del testing.
+## Resumen de la reunión:
+En esta reunión se ha realizado el release de la beta, creando su respectiva [rama](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/tree/beta).
+
+Además, se ha cerrado el issue correspondiente al alpha release, puesto que en su momento no fue realizada.
+
+Por último, se ha establecido un límite para realizar la primera parte del testing (parte teórica) para el miércoles 14/12/2022. Esto se ha decidido así para poder realizar con tiempo las pruebas pertinentes.
+
+## Tareas a Realizar:
+- Próxima reunión 12/12/2022
+- Continuar desarrollando los problemas de testing.
