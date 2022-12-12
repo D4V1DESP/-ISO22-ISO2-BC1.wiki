@@ -174,8 +174,8 @@ En esta reunión se ha realizado el release de la beta, creando su respectiva [r
 
 Además, se ha cerrado el issue correspondiente al alpha release, puesto que en su momento no fue realizada.
 
-Por último, se ha establecido un límite para realizar la primera parte del testing (parte teórica) para el miércoles 14/12/2022. Esto se ha decidido así para poder realizar con tiempo las pruebas pertinentes.
+Por último, se ha establecido un límite para realizar la primera parte del testing (parte teórica) para el viernes 16/12/2022. Esto se ha decidido así para poder realizar con tiempo las pruebas pertinentes.
 
 ## Tareas a Realizar:
-- Próxima reunión 12/12/2022
+- Próxima reunión 20/12/2022
 - Continuar desarrollando los problemas de testing.
