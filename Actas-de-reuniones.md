@@ -152,9 +152,9 @@ Seguidamente, hemos añadido a la página ['Gestión del Cambio'](https://github
 Tras esto, hemos realizado el pull request de la iteración 6. Todo esto puede verse reflejado en la rama ['main'](https://github.com/D4V1DESP/-ISO22-ISO2-BC1).
 
 Por último, hemos repartido los problemas a realizar de testing. Primero, hemos decidido las parejas (exceptuando una persona que trabajará sola debido a la expulsión del miembro) que trabajarán para realizar los testing a estos problemas. Después, se ha procedido al reparto de problemas, quedando las parejas (con sus problemas) de la siguiente manera:
-- Pablo Díaz Calderón y Pablo Porrero Almansa. (Problema 1 "Fecha")
+- Pablo Díaz Calderón y Pablo Porrero Almansa. (Problema 2 "Triangulo")
 - Johnatan Mora Pardo y José Luis Nieto García-Carpintero (Problema 3 "Cuenta bancaria")
-- David Gómez Escobar. (Problema 2 "Triangulo")
+- David Gómez Escobar. (Problema 1 "Fecha")
 
 ## Tareas a Realizar:
 - Próxima reunión 12/12/2022
@@ -179,3 +179,23 @@ Por último, se ha establecido un límite para realizar la primera parte del tes
 ## Tareas a Realizar:
 - Próxima reunión 20/12/2022
 - Continuar desarrollando los problemas de testing.
+
+# Acta de la Reunión 16/12/2022
+### Asistentes:
+David.Gomez31@alu.uclm.es / Johnatan.Mora@alu.uclm.es / JoseLuis.Nieto1@alu.uclm.es / Pablo.Porrero@alu.uclm.es / Pablo.Diaz12@alu.uclm.es
+## Imprevistos:
+Se nos pasó crear los release de la alfa y la beta, por lo que serán realizadas hoy.
+## Orden del día:
+- Creación de los release Alpha y Beta.
+- Sorteo de testing entre las parejas
+## Resumen de la reunión:
+Al comenzar esta reunión, nos hemos fijado que en apartado 'Releases' de nuestro proyecto no había nada. Aquí debería estar reflejado los releases de la ['Alpha'](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/releases/tag/Alpha) y la ['Beta'](https://github.com/D4V1DESP/-ISO22-ISO2-BC1/releases/tag/Beta), por lo que lo hemos hecho hoy.
+
+Por último, hemos realizado el sorteo para ver que problemas de los que hemos realizado en el trabajo teórico debe realizar el testing cada pareja. El sorteo ha quedado de la siguiente manera:
+- Pablo Díaz Calderón y Pablo Porrero Almansa deben realizar el testing del Problema 1 "Fecha".
+- Johnatan Mora Pardo y José Luis Nieto García-Carpintero deben realizar el testing del Problema 2 "Triangulo".
+- David Gómez Escobar debe realizar el testing del Problema 3 "Cuenta bancaria".
+## Tareas a Realizar:
+- Próxima reunión 21/12/2022
+- Comenzar y desarrollar el testing de los problemas.
+
