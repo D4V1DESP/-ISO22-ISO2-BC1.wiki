@@ -1,1 +1,16 @@
 # Integrantes del Grupo
+## David Gómez Escobar
+
+ - **Trabajo en equipo:** Para empezar, me gustaría decir, que a pesar de que en un principio cuando se nos presento el inicio de la práctica, con un grupo, en el que prácticamente no nos conocíamos ninguno podría haber supuesto un arduo camino, pero con el paso del tiempo, fuimos adaptándonos unos a otros para así poder paso a paso llevar este trabajo hacia delante, con los consiguientes errores o fallos que supondría y fuimos siendo capaces de superarlos, mediante varias discusiones, que nos llevaban a un nuevo aprendizaje, además de una importante lección, de como es realmente el trabajo en equipo dentro de un ámbito más real dentro de la Ingeniería del Software. Por ello me encuentro satisfecho, con el trabajo realizado en grupo, valorando nuestro esfuerzo con una nota de entre 7 u 8.
+
+ - **Valoración personal:** En cuanto a mi persona, siento que he aprendido ciertas cosas que me serán útiles a lo largo de mi desarrollo profesional, ya sea el uso de GitHub o Maven, además de ciertas capacidades más relacionadas con las llamadas "softskills", como son la capacidad de comunicación, gracias a las reuniones realizadas a lo largo de este proyecto, también quiero recalcar la capacidad de gestión del tiempo que en más momentos de los que planeábamos se nos ha echado encima, llevándonos a replanificar nuestra agenda, así como gestión de posibles errores producidos al tener que aprender estas dos herramientas mencionadas con anterioridad. Con esto dicho, a mi parecer me encontraría conforme adquiriendo una nota de un 7 o 7,5.
+
+ - **Opinión de la asignatura:** Con respecto a la asignatura, mi opinión ha ido variando a lo largo del tiempo, desde un inicio en el que no me terminaba de convencer la utilidad de esta, debido ampliamente a no entender cual era el objetivo de esta, asta este preciso instante donde he de decir, que ha diferencia del resto de posibles prácticas que haya realizado, está es la que de momento mayor valor me ha aportado, cambiando mi concepto de trabajo en el ámbito de desarrollo de software, también me ha supuesto aprender el concepto de empaquetado y reusabilidad del código, haciéndome ver las cosas desde un punto de vista totalmente diferente. Además de enseñarme una gran lección, como es que siempre se han de hacer cosas sin importar si estas estén llevadas a cabo de manera correcta, ya que equivocándose es como se adquieren los mayores aprendizajes, para así no volver a tropezarles con los mismos en el futuro.
+
+**Consejos futuros:** Por mi parte me gustaría aportar los siguiente consejos para alumnos futuros:
+
+ > **GitHub y Maven:** Aprended a hacer uso de ambas herramientas, ya que son muy útiles y muy prácticas a la hora de desarrollar software.
+
+ > **Empaquetado:** Cuando Ismael hable de los paquetes y componentes en Java, prestar mucha atención, ya que al final de esta práctica, esta es una de las cosas que cambiará vuestro punto de vista en el desarrollo software.
+
+ > **Código:** A nosotros nos ha costado darnos cuenta, pero la implementación del código no es lo único meramente importante en el desarrollo de un proyecto.
