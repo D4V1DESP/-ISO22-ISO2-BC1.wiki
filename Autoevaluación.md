@@ -14,3 +14,15 @@
  > **Empaquetado:** Cuando Ismael hable de los paquetes y componentes en Java, prestar mucha atención, ya que al final de esta práctica, esta es una de las cosas que cambiará vuestro punto de vista en el desarrollo software.
 
  > **Código:** A nosotros nos ha costado darnos cuenta, pero la implementación del código no es lo único meramente importante en el desarrollo de un proyecto.
+
+
+## Pablo Porrero Almansa
+
+ - **Trabajo en equipo:** Cuando empezó esta asignatura, todo el equipo podría pensar que esta práctica podría complicarse, ya que no nos conocíamos mucho y no sabíamos la manera de trabajar del resto de integrantes. Además, nuestro grupo contaba con un participante menos, (5 en lugar de 6), lo cual hacía que las cosas pintasen todavía peor. Sin embargo, una vez ya terminada la asignatura, creo que todos estamos de acuerdo en que hemos realizado un gran trabajo y que hemos sido capaces de coordinarnos mejor de lo esperado. Es por esto que estoy orgulloso del esfuerzo que todos hemos puesto en dicha práctica, al cual le daría una nota de 7,5 u 8.
+
+ - **Valoración personal:** Personalmente, creo que ha sido una de las asignaturas más útiles en lo que llevo de carrera. Yo pensaba que todos llevábamos una buena base de conocimientos y programación al empezar el curso, pero ahora veo que Ismael llevaba razón cuando nos decía que no sabíamos programar. Pese a esto, hemos aprendido mucho, tanto de organización, cumplir planificaciones, simular la realización de un proyecto, o trabajar en equipo de una manera más seria afrontando problemas más reales que en el resto de asignaturas. Por lo tanto, a este apartado le doy una nota entorno al 7/8.
+
+ - **Opinión de la asignatura:** Hablando de la asignatura, creo que a todos nos asustó un poco las primeras semanas. Pensábamos que sería una práctica más la cual no nos iba a aportar nada y que encima parecía bastante compleja. Pero a lo largo del curso, mi visión sobre esta ha cambiado. Hemos aprendido a usar de manera básica herramientas como Maven, nos han enseñado bastante sobre el uso de GitHub, y de muchas herramientas y utilidades que sí que usaremos el día de mañana cuando salgamos a trabajar en cualquier empresa. Una vez terminado este cuatrimestre, veo que la práctica en sí no era tan difícil como presuponíamos en un principio, y que si te organizas bien y trabajas todas las semanas, se puede sacar adelante fácilmente y con nota. Dicho esto, estoy satisfecho con los conocimientos adquiridos en esta asignatura, así como de la atención recibida por parte de los profesores.
+
+**Consejos futuros:**
+Considero que las prácticas están bien planteadas tal como están, ya que parte de la esencia de estas está en no saber muy bien qué hacer al principio, e ir aprendiendo con el paso del tiempo y darse cuenta de que en realidad, es muy sencilla, y su objetivo es simular situaciones que pueden pasar en un entorno de trabajo de una empresa real.
